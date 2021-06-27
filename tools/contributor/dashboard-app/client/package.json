@@ -19,8 +19,8 @@
   "author": "freeCodeCamp <team@freecodecamp.org>",
   "main": "none",
   "scripts": {
-    "build": "cross-env SKIP_PREFLIGHT_CHECK=true react-scripts build",
-    "dev": "develop",
+    "build": "node init && cross-env SKIP_PREFLIGHT_CHECK=true react-scripts build",
+    "dev": "node init && develop",
     "develop": "cross-env REACT_APP_HOST=local SKIP_PREFLIGHT_CHECK=true react-scripts start",
     "eject": "react-scripts eject",
     "test": "SKIP_PREFLIGHT_CHECK=true react-scripts test"

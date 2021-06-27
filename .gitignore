@@ -1,5 +1,4 @@
 ### VisualStudioCode ###
-.vscode/*
 
 ### WebStorm ###
 .idea/*
@@ -148,8 +147,6 @@ jspm_packages/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
-.env.test
 
 # gatsby files
 .cache/
@@ -182,3 +179,7 @@ client/static/_redirects
 
 ### UI Components ###
 tools/ui-components/dist
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat

@@ -19,10 +19,10 @@
   "author": "freeCodeCamp <team@freecodecamp.org>",
   "main": "none",
   "scripts": {
-    "dev": "develop",
+    "dev": "node init && develop",
     "develop": "nodemon",
     "lint": "standard --fix",
-    "start": "node index.js",
+    "start": "node init && node index.js",
     "test": "cross-env TEST_ENV=true jest --forceExit && standard",
     "test:watch": "jest --watch --notify --notifyMode=change --coverage"
   },
